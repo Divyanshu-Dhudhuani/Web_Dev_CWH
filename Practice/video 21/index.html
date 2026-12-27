@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* specificity is 11 */
+        h1 {
+            color: aqua;
+        }
+
+        /* specificity is 10 */
+        .yellow {
+            color: yellow;
+        }
+
+        /* specificity is 10 */
+        .cred {
+            color: red;
+        }
+
+        /* specificity is 1 + 10 = 11 */
+        h1.yellow {
+            color: pink;
+        }
+
+        /* specificity is 10 */
+        .cpurple {
+            color: purple;
+        }
+
+        /* This is an example of attribute, specificity is 10 */
+        /* [hello="a"]{
+            background-color: pink;
+        } */
+
+
+        div#pink {
+            color: yellow;
+        }
+
+        #pink {
+            color: pink;
+        }
+        /* specificity = 1 + 10 + 10 + 10 + 10 =41 */
+        a.harryclass.rohan-class[href]:visited {
+    color: pink;
+    }
+
+    a.harryclass.rohan-class[href="https://www.google.com"]:hover {
+        color: blueviolet;
+    }
+        /* specificity = 1 + 10 + 10 = 21 */
+        a.harryclass:hover{
+            color: white;
+        }
+
+        
+        a.tp:visited{
+            color:red;
+        }
+
+
+        /* if you write hover after visited then if you hover over the visited link then it will also change colour because they have the same specificity value. The visited and hover compete when the link is visited & similarly active and hover compete whent the link is active(link is pressed) */
+        a.tp:hover{
+            color: aqua;
+        }
+        a.tp:active{
+            color: maroon;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1 class="yellow cred cpurple" hello="a">CSS Specificity</h1>
+    </div>
+    <div id="pink">
+        Lorem, ipsum.
+    </div>
+    <div>
+        <a href="https://www.google.com" class="harryclass rohan-class">Google</a>
+    </div>
+    <div>
+        <a href="https://www.facebook.com" class="harryclass">Facebook</a>
+    </div>
+    <div>
+        <a href="sletscheck.com" class="tp">trial</a>
+    </div>
+</body>
+
+</html>

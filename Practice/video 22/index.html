@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            border: 2px solid black;
+            /* width: 1470px; */
+            width: 80vw;
+            height: 10vh;
+            background-color: aquamarine;
+            box-sizing: border-box;
+            margin: auto;
+        }
+
+        html {
+            font-size: 12px;
+        }
+
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .container {
+            border: 2px solid black;
+            /* width: 1470px; */
+            font-size: 18px;
+            width: 80vw;
+            /* height: 80vh; */
+            min-height: 80vh;
+            background-color: aquamarine;
+            box-sizing: border-box;
+            margin: 23px auto;
+        }
+        
+        .container> div{
+            /* inherits 18 from above then multiplies it by 2, hence the final font-size is 36px */
+            /* Note: by default 16px is inherited so, if font-size: 18px wouldn't have been there then the font-size here would be 32px */
+            /* font-size: 2em; */
+            /* multiplies 2 to the font-size to the root i.e HTML */
+            font-size: 2rem;
+            /* relative to the width of parent, i.e div in this case */
+            border: 2px solid red;
+            width: 50%;
+        }
+
+        .container > div > div{
+            border: 2px solid blue;
+            /* in this case 50% of the parent i.e paragraph in this case */
+            width: 50%;
+        }
+
+        .mycont{
+            border: 2px solid black;
+            box-sizing: border-box;
+            margin: 23px auto;
+            color: black;
+            font-size: 22px;
+            /* for this device(laptop) max is width, which translates to vw */
+            /* width: 100vmin; */
+            width: 80vw;
+            /* for this device(laptop) min is height, which trnaslates to vh */
+            /* height: 100vmin; */
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        This is a box
+    </div>
+    <div class="container">
+    <div>
+        
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit nihil, incidunt illo eius officia similique pariatur possimus nostrum natus iusto amet impedit sunt ut dolor repellat error dolorum. Facilis, cum illum, iste neque recusandae omnis inventore molestias aliquid fugiat beatae distinctio? Deleniti amet adipisci unde corrupti enim, eius fugit odio, alias corporis autem, vitae deserunt perferendis!
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis minima distinctio commodi impedit quia molestiae, atque rem? Adipisci velit natus dignissimos maxime eius.
+        </div>
+    </div>
+    </div>
+
+    <div class="mycont">
+        I am another container
+    </div>
+</body>
+</html>
