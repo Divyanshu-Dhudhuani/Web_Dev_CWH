@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            border: 2px solid black;
+            padding: 34px;
+            box-shadow: 5px 15px 5px #70a711;
+        }
+
+        .text-element {
+            text-shadow: 2px 2px 4px #ed1717;
+            /* outline is outside border and doesn't take space in the box model */
+            outline: 2px solid black;
+            border: 2px solid green;
+            /* how far or inside do you want the outline */
+            outline-offset: 6px;
+            /* to make outline curvy, you need to make border curvy and outline follows it */
+            border-radius: 10px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="box">I am box</div>
+
+    <p class="text-element">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum saepe voluptatum incidunt nobis quis!
+        Sit, ea dolorem alias beatae consequuntur voluptatem veritatis velit corrupti sed maxime dicta asperiores, nemo
+        incidunt inventore aspernatur est.
+    </p>
+</body>
+
+</html>
